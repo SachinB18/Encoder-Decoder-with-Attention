@@ -1,0 +1,57 @@
+# Dependencies and virtual environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# LaTeX temporary files (we keep .tex, not .pdf)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+
+# Documentation files (optional)
+EXECUTION_SUMMARY.md
+CHECKLIST.md
+SUBMISSION_GUIDE.md
+LATEX_COMPILATION_GUIDE.md
+ASSIGNMENT_REPORT.tex
+ASSIGNMENT_REPORT.pdf
+Title_*.pdf
+
+# Keep assignment files
+!assignment6.ipynb
+!ASSIGNMENT_REPORT.md
+!news_summary.csv
+!README.md
+!requirements.txt
