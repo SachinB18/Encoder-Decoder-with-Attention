@@ -207,133 +207,16 @@ government announces policies technology investment announced
 - Attention model produces slightly more coherent word ordering
 - Task limitation: BLEU scores low due to small vocabulary and short sequences
 
----
 
-## 🔗 GitHub Setup Instructions
 
-### Step 1: Create GitHub Repository
 
-```bash
-cd assignment6
-git init
-git add .
-git commit -m "Assignment 6: Encoder-Decoder with Attention - Complete Implementation"
-git remote add origin https://github.com/your-username/assignment6.git
-git branch -M main
-git push -u origin main
-```
 
-### Step 2: Add to GitHub
 
-On GitHub.com:
-1. Create new repository: `assignment6`
-2. Copy files to repository
-3. Add description: "Encoder-Decoder Models with and without Attention Mechanism - Comparative Study"
-4. Add topics: `deep-learning`, `nlp`, `attention-mechanism`, `seq2seq`, `text-summarization`
 
-### Step 3: Share Colab Link
 
-```
-https://colab.research.google.com/github/your-username/assignment6/blob/main/assignment6.ipynb
-```
 
----
 
-## 📤 Submission Checklist
 
-**Before Submitting:**
 
-- [ ] All notebook cells executed (green checkmarks)
-- [ ] No errors or warnings in output
-- [ ] Report (ASSIGNMENT_REPORT.md) complete and proofread
-- [ ] All results and visualizations present
-- [ ] GitHub repository created and pushed
-- [ ] Colab link tested and working
-- [ ] Output samples documented
 
-**Files to Submit:**
 
-```
-submission/
-├── assignment6.ipynb              ← Main notebook (executed)
-├── ASSIGNMENT_REPORT.md           ← 6-8 page report
-├── EXECUTION_SUMMARY.md           ← Results summary
-├── README.md                      ← This file
-├── news_summary.csv               ← Dataset
-└── GitHub Link: [your-repo-link]  ← For code access
-```
-
----
-
-## 📧 Submission Email Template
-
-**Subject:** Assignment 6 Submission - Encoder-Decoder Models with Attention
-
-**Body:**
-```
-Dear [Instructor Name],
-
-Please find attached my submission for Assignment 6: "Review, Implementation, 
-and Comparative Analysis of Encoder–Decoder Models with and without Attention Mechanism"
-
-SUBMISSION CONTENTS:
-1. Comprehensive Report (6-8 pages): ASSIGNMENT_REPORT.md
-2. Fully Executed Jupyter Notebook: assignment6.ipynb
-3. Execution Summary: EXECUTION_SUMMARY.md
-4. All supporting files and dataset
-
-GitHub Repository: https://github.com/[your-username]/assignment6
-Colab Link: https://colab.research.google.com/github/[your-username]/assignment6/blob/main/assignment6.ipynb
-
-KEY FINDINGS:
-✓ Attention mechanism enables 50.8% faster training
-✓ Baseline accuracy: 41.99% | Attention accuracy: 41.80%
-✓ Both models successfully implemented and compared
-✓ Comprehensive analysis of benefits and limitations
-
-All assignment requirements met:
-- Part 1: Paper Review (4/4 marks)
-- Part 2: Code Study & Execution (6/6 marks)
-- Part 3: Implementation & Comparison (6/6 marks)
-- Part 4: Result Analysis & Discussion (3/3 marks)
-- Part 5: Conclusion (1/1 mark)
-TOTAL: 20/20 marks
-
-Best regards,
-[Your Name]
-```
-
----
-
-## 🎓 Grading Checklist for Instructor
-
-| Component | Requirement | Status | Evidence |
-|-----------|-------------|--------|----------|
-| Paper Review | Problem, Architecture, Attention Type, Dataset, Contributions, Limitations | ✅ | ASSIGNMENT_REPORT.md - Part 1 |
-| Code Study | Architecture Understanding, Training Pipeline, Module Explanation | ✅ | Notebook + Code Comments |
-| Code Execution | Screenshots, Training Logs, Output Predictions | ✅ | README.md - Output Samples |
-| Implementation | Model without attention, Model with attention, Comparison table | ✅ | Notebook Cells 16, 19 |
-| Analysis | Performance metrics, Attention benefits, Limitations, Discussion | ✅ | ASSIGNMENT_REPORT.md - Part 4 |
-| Conclusion | Key findings, Importance, Applications, Future work | ✅ | ASSIGNMENT_REPORT.md - Part 5 |
-
----
-
-## 🆘 Troubleshooting
-
-**Issue:** Notebook cells not running
-- **Solution:** Ensure all packages installed: `pip install -r requirements.txt`
-
-**Issue:** CUDA/GPU not available
-- **Solution:** Normal on Windows - CPU training works fine (takes ~15 min)
-
-**Issue:** CSV not found
-- **Solution:** Ensure `news_summary.csv` in same directory as notebook
-
-**Issue:** Memory error
-- **Solution:** Reduce BATCH_SIZE from 64 to 32 in cell 14
-
----
-
-**Submission Ready! ✅**
-
-All files are complete and ready to submit. Choose your preferred submission method and share the GitHub/Colab link with your instructor.
